@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T01:30:58.786566+08:00",
+ "generated_at": "2026-12-07T07:39:44.920063+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 104.945,
+   "price": 104.992,
    "previous": 104.72,
-   "pct": 0.21
+   "pct": 0.26
   },
   {
    "name": "美债30Y",
@@ -39,23 +39,23 @@
   {
    "name": "联邦基金期货",
    "symbol": "ZQ=F",
-   "price": 95.69,
+   "price": 95.695,
    "previous": 95.92,
-   "pct": -0.24
+   "pct": -0.23
   },
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 83.15,
+   "price": 83.06,
    "previous": 86.41,
-   "pct": -3.77
+   "pct": -3.88
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 26937.75,
+   "price": 27056.0,
    "previous": 27563.25,
-   "pct": -2.27
+   "pct": -1.84
   },
   {
    "name": "纳斯达克",
@@ -74,23 +74,23 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 46697.63,
+   "price": 46228.81,
    "previous": 58867.992,
-   "pct": -20.67
+   "pct": -21.47
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1445.3,
+   "price": 1430.49,
    "previous": 1645.016,
-   "pct": -12.14
+   "pct": -13.04
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3783.3,
+   "price": 3826.3,
    "previous": 3627.7,
-   "pct": 4.29
+   "pct": 5.47
   },
   {
    "name": "美光MU",
@@ -149,13 +149,13 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": -6.60138761106e-05,
-   "rate_pct": -0.0066
+   "rate": 1.79836579805e-05,
+   "rate_pct": 0.0018
   },
   {
    "symbol": "ETHUSDT",
-   "rate": -7.16459281856e-05,
-   "rate_pct": -0.0072
+   "rate": -4.2658393906e-05,
+   "rate_pct": -0.0043
   }
  ],
  "polymarket": [
@@ -172,8 +172,8 @@
    "yes": 0.1
   },
   {
-   "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-   "yes": 1.1
+   "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+   "yes": 96.9
   }
  ]
 }
