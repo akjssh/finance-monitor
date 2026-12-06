@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:01:41.954100+08:00",
+ "generated_at": "2026-12-06T08:57:23.604279+08:00",
  "quotes": [
   {
    "name": "美元指数",
@@ -74,16 +74,16 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 43334.71,
-   "previous": 59621.582,
-   "pct": -27.32
+   "price": 43122.65,
+   "previous": 58867.992,
+   "pct": -26.75
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1323.28,
-   "previous": 1661.6531,
-   "pct": -20.36
+   "price": 1332.76,
+   "previous": 1645.016,
+   "pct": -18.98
   },
   {
    "name": "黄金",
@@ -143,37 +143,37 @@
   }
  ],
  "fng": {
-  "value": 9,
+  "value": 8,
   "label": "Extreme Fear"
  },
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 3.38192793012e-05,
-   "rate_pct": 0.0034
+   "rate": 1.89620857854e-05,
+   "rate_pct": 0.0019
   },
   {
    "symbol": "ETHUSDT",
-   "rate": -1.4264470298e-05,
-   "rate_pct": -0.0014
+   "rate": -2.33680575677e-05,
+   "rate_pct": -0.0023
   }
  ],
  "polymarket": [
   {
    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-   "yes": 1.8
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-   "yes": 0.4
-  },
-  {
-   "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-   "yes": 96.5
+   "yes": 1.6
   },
   {
    "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
    "yes": 0.1
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+   "yes": 0.2
+  },
+  {
+   "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+   "yes": 96.7
   }
  ]
 }
