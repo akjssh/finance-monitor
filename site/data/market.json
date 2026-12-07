@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T07:39:44.920063+08:00",
+ "generated_at": "2026-12-07T12:39:47.529996+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 104.992,
+   "price": 105.0,
    "previous": 104.72,
-   "pct": 0.26
+   "pct": 0.27
   },
   {
    "name": "美债30Y",
@@ -39,23 +39,23 @@
   {
    "name": "联邦基金期货",
    "symbol": "ZQ=F",
-   "price": 95.695,
+   "price": 95.685,
    "previous": 95.92,
-   "pct": -0.23
+   "pct": -0.24
   },
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 83.06,
+   "price": 84.44,
    "previous": 86.41,
-   "pct": -3.88
+   "pct": -2.28
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 27056.0,
+   "price": 26740.25,
    "previous": 27563.25,
-   "pct": -1.84
+   "pct": -2.99
   },
   {
    "name": "纳斯达克",
@@ -67,30 +67,30 @@
   {
    "name": "韩国KOSPI",
    "symbol": "^KS11",
-   "price": 5241.55,
-   "previous": 4915.68,
-   "pct": 6.63
+   "price": 5237.87,
+   "previous": 5221.17,
+   "pct": 0.32
   },
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 46228.81,
-   "previous": 58867.992,
-   "pct": -21.47
+   "price": 47277.32,
+   "previous": 52760.89,
+   "pct": -10.39
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1430.49,
-   "previous": 1645.016,
-   "pct": -13.04
+   "price": 1468.98,
+   "previous": 1610.955,
+   "pct": -8.81
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3826.3,
+   "price": 3787.5,
    "previous": 3627.7,
-   "pct": 5.47
+   "pct": 4.4
   },
   {
    "name": "美光MU",
@@ -123,16 +123,16 @@
   {
    "name": "SK海力士",
    "symbol": "000660.KS",
-   "price": 1253000.0,
-   "previous": 1110000.0,
-   "pct": 12.88
+   "price": 1232000.0,
+   "previous": 1237000.0,
+   "pct": -0.4
   },
   {
    "name": "三星电子",
    "symbol": "005930.KS",
-   "price": 188800.0,
-   "previous": 179100.0,
-   "pct": 5.42
+   "price": 185850.0,
+   "previous": 191700.0,
+   "pct": -3.05
   },
   {
    "name": "费城半导体",
@@ -143,37 +143,37 @@
   }
  ],
  "fng": {
-  "value": 8,
+  "value": 6,
   "label": "Extreme Fear"
  },
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 1.79836579805e-05,
-   "rate_pct": 0.0018
+   "rate": -5.6465622496e-05,
+   "rate_pct": -0.0056
   },
   {
    "symbol": "ETHUSDT",
-   "rate": -4.2658393906e-05,
-   "rate_pct": -0.0043
+   "rate": -3.65888178762e-05,
+   "rate_pct": -0.0037
   }
  ],
  "polymarket": [
   {
    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-   "yes": 1.7
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-   "yes": 0.2
+   "yes": 1.4
   },
   {
    "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
    "yes": 0.1
   },
   {
+   "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+   "yes": 0.2
+  },
+  {
    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-   "yes": 96.9
+   "yes": 97.2
   }
  ]
 }
