@@ -1,179 +1,179 @@
 {
- "generated_at": "2026-12-07T12:39:47.529996+08:00",
+ "generated_at": "2026-12-09T00:59:03.993094+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 105.0,
-   "previous": 104.72,
-   "pct": 0.27
+   "price": 104.683,
+   "previous": 105.04,
+   "pct": -0.34
   },
   {
    "name": "美债30Y",
    "symbol": "^TYX",
-   "price": 5.378,
-   "previous": 5.301,
-   "pct": 1.45
+   "price": 5.343,
+   "previous": 5.425,
+   "pct": -1.51
   },
   {
    "name": "美债10Y",
    "symbol": "^TNX",
-   "price": 5.022,
-   "previous": 4.923,
-   "pct": 2.01
+   "price": 4.983,
+   "previous": 5.076,
+   "pct": -1.83
   },
   {
    "name": "美债5Y",
    "symbol": "^FVX",
-   "price": 4.859,
-   "previous": 4.756,
-   "pct": 2.17
+   "price": 4.825,
+   "previous": 4.919,
+   "pct": -1.91
   },
   {
    "name": "美债13周",
    "symbol": "^IRX",
-   "price": 4.218,
-   "previous": 4.147,
-   "pct": 1.71
+   "price": 4.247,
+   "previous": 4.215,
+   "pct": 0.76
   },
   {
    "name": "联邦基金期货",
    "symbol": "ZQ=F",
-   "price": 95.685,
-   "previous": 95.92,
-   "pct": -0.24
+   "price": 95.83,
+   "previous": 95.927,
+   "pct": -0.1
   },
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 84.44,
-   "previous": 86.41,
-   "pct": -2.28
+   "price": 81.91,
+   "previous": 84.36,
+   "pct": -2.9
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 26740.25,
-   "previous": 27563.25,
-   "pct": -2.99
+   "price": 26544.0,
+   "previous": 27656.5,
+   "pct": -4.02
   },
   {
    "name": "纳斯达克",
    "symbol": "^IXIC",
-   "price": 24186.78,
-   "previous": 24129.5,
-   "pct": 0.24
+   "price": 23896.043,
+   "previous": 24800.05,
+   "pct": -3.65
   },
   {
    "name": "韩国KOSPI",
    "symbol": "^KS11",
-   "price": 5237.87,
-   "previous": 5221.17,
-   "pct": 0.32
+   "price": 5328.41,
+   "previous": 5284.58,
+   "pct": 0.83
   },
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 47277.32,
-   "previous": 52760.89,
-   "pct": -10.39
+   "price": 46251.84,
+   "previous": 45358.29,
+   "pct": 1.97
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1468.98,
-   "previous": 1610.955,
-   "pct": -8.81
+   "price": 1408.22,
+   "previous": 1412.3503,
+   "pct": -0.29
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3787.5,
-   "previous": 3627.7,
-   "pct": 4.4
+   "price": 3793.6,
+   "previous": 3770.9,
+   "pct": 0.6
   },
   {
    "name": "美光MU",
    "symbol": "MU",
-   "price": 727.08,
-   "previous": 646.95,
-   "pct": 12.39
+   "price": 662.905,
+   "previous": 731.58,
+   "pct": -9.39
   },
   {
    "name": "闪迪SNDK",
    "symbol": "SNDK",
-   "price": 102.46,
-   "previous": 85.36,
-   "pct": 20.03
+   "price": 87.48,
+   "previous": 93.87,
+   "pct": -6.81
   },
   {
    "name": "西数WDC",
    "symbol": "WDC",
-   "price": 315.64,
-   "previous": 292.11,
-   "pct": 8.06
+   "price": 292.65,
+   "previous": 337.22,
+   "pct": -13.22
   },
   {
    "name": "希捷STX",
    "symbol": "STX",
-   "price": 543.12,
-   "previous": 509.66,
-   "pct": 6.57
+   "price": 505.675,
+   "previous": 593.65,
+   "pct": -14.82
   },
   {
    "name": "SK海力士",
    "symbol": "000660.KS",
-   "price": 1232000.0,
-   "previous": 1237000.0,
-   "pct": -0.4
+   "price": 1270000.0,
+   "previous": 1260000.0,
+   "pct": 0.79
   },
   {
    "name": "三星电子",
    "symbol": "005930.KS",
-   "price": 185850.0,
-   "previous": 191700.0,
-   "pct": -3.05
+   "price": 187000.0,
+   "previous": 193200.0,
+   "pct": -3.21
   },
   {
    "name": "费城半导体",
    "symbol": "^SOX",
-   "price": 9362.482,
-   "previous": 9186.71,
-   "pct": 1.91
+   "price": 8918.357,
+   "previous": 9883.19,
+   "pct": -9.76
   }
  ],
  "fng": {
-  "value": 6,
+  "value": 7,
   "label": "Extreme Fear"
  },
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": -5.6465622496e-05,
-   "rate_pct": -0.0056
+   "rate": 3.54746458827e-05,
+   "rate_pct": 0.0035
   },
   {
    "symbol": "ETHUSDT",
-   "rate": -3.65888178762e-05,
-   "rate_pct": -0.0037
+   "rate": 5.4742979513e-05,
+   "rate_pct": 0.0055
   }
  ],
  "polymarket": [
   {
    "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-   "yes": 1.4
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
-   "yes": 0.1
+   "yes": 1.2
   },
   {
    "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
    "yes": 0.2
   },
   {
+   "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+   "yes": 0.9
+  },
+  {
    "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-   "yes": 97.2
+   "yes": 97.8
   }
  ]
 }
