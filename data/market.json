@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T10:59:02.236940+08:00",
+ "generated_at": "2026-12-17T17:27:01.968689+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 106.457,
-   "previous": 105.51,
-   "pct": 0.9
+   "price": 106.325,
+   "previous": 105.92,
+   "pct": 0.38
   },
   {
    "name": "美债30Y",
@@ -39,23 +39,23 @@
   {
    "name": "联邦基金期货",
    "symbol": "ZQ=F",
-   "price": 95.655,
-   "previous": 95.933,
-   "pct": -0.29
+   "price": 95.475,
+   "previous": 95.935,
+   "pct": -0.48
   },
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 79.65,
-   "previous": 77.2,
-   "pct": 3.17
+   "price": 79.45,
+   "previous": 77.52,
+   "pct": 2.49
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 26781.5,
-   "previous": 26322.5,
-   "pct": 1.74
+   "price": 26950.0,
+   "previous": 25987.25,
+   "pct": 3.7
   },
   {
    "name": "纳斯达克",
@@ -67,30 +67,30 @@
   {
    "name": "韩国KOSPI",
    "symbol": "^KS11",
-   "price": 5142.47,
+   "price": 5153.66,
    "previous": 5351.09,
-   "pct": -3.9
+   "pct": -3.69
   },
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 44712.47,
+   "price": 44917.17,
    "previous": 47585.773,
-   "pct": -6.04
+   "pct": -5.61
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1390.2,
+   "price": 1411.13,
    "previous": 1469.5276,
-   "pct": -5.4
+   "pct": -3.97
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3694.5,
-   "previous": 3743.7,
-   "pct": -1.31
+   "price": 3699.0,
+   "previous": 3689.6,
+   "pct": 0.25
   },
   {
    "name": "美光MU",
@@ -123,16 +123,16 @@
   {
    "name": "SK海力士",
    "symbol": "000660.KS",
-   "price": 1226000.0,
+   "price": 1224000.0,
    "previous": 1268000.0,
-   "pct": -3.31
+   "pct": -3.47
   },
   {
    "name": "三星电子",
    "symbol": "005930.KS",
-   "price": 178200.0,
+   "price": 179000.0,
    "previous": 186900.0,
-   "pct": -4.65
+   "pct": -4.23
   },
   {
    "name": "费城半导体",
@@ -149,27 +149,31 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 4.80419921352e-05,
-   "rate_pct": 0.0048
+   "rate": 8.09505815174e-05,
+   "rate_pct": 0.0081
   },
   {
    "symbol": "ETHUSDT",
-   "rate": -1.0337626856e-05,
-   "rate_pct": -0.001
+   "rate": 5.68745119789e-05,
+   "rate_pct": 0.0057
   }
  ],
  "polymarket": [
   {
    "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "yes": 20.5
+   "yes": 19.5
+  },
+  {
+   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+   "yes": 0.4
   },
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
    "yes": 78.5
   },
   {
-   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-   "yes": 0.4
+   "question": "No change in Bank of Japan’s interest rates after the December 2026 meeting?",
+   "yes": 0.2
   }
  ]
 }
