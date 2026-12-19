@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:11:18.711946+08:00",
+ "generated_at": "2026-12-20T06:10:54.550933+08:00",
  "quotes": [
   {
    "name": "美元指数",
@@ -74,16 +74,16 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 46856.26,
+   "price": 47059.86,
    "previous": 44234.395,
-   "pct": 5.93
+   "pct": 6.39
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1544.91,
+   "price": 1556.31,
    "previous": 1379.5851,
-   "pct": 11.98
+   "pct": 12.81
   },
   {
    "name": "黄金",
@@ -149,23 +149,23 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 7.05497165352e-05,
-   "rate_pct": 0.0071
+   "rate": 5.00431076152e-05,
+   "rate_pct": 0.005
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 3.97934598355e-05,
-   "rate_pct": 0.004
+   "rate": 1.54974239333e-05,
+   "rate_pct": 0.0015
   }
  ],
  "polymarket": [
   {
-   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "yes": 82.5
+   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+   "yes": 0.4
   },
   {
-   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-   "yes": 15.5
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "yes": 82.5
   }
  ]
 }
