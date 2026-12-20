@@ -1,13 +1,6 @@
 {
- "generated_at": "2026-12-21T04:42:30.213828+08:00",
+ "generated_at": "2026-12-21T07:56:23.087550+08:00",
  "quotes": [
-  {
-   "name": "美元指数",
-   "symbol": "DX-Y.NYB",
-   "price": 106.441,
-   "previous": 105.72,
-   "pct": 0.68
-  },
   {
    "name": "美债30Y",
    "symbol": "^TYX",
@@ -46,16 +39,16 @@
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 80.69,
+   "price": 81.1,
    "previous": 76.08,
-   "pct": 6.06
+   "pct": 6.6
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 28118.25,
+   "price": 28174.75,
    "previous": 25748.5,
-   "pct": 9.2
+   "pct": 9.42
   },
   {
    "name": "纳斯达克",
@@ -74,23 +67,23 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 46735.94,
+   "price": 46400.58,
    "previous": 43988.54,
-   "pct": 6.25
+   "pct": 5.48
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1548.98,
+   "price": 1540.48,
    "previous": 1358.8394,
-   "pct": 13.99
+   "pct": 13.37
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3677.9,
+   "price": 3687.3,
    "previous": 3738.1,
-   "pct": -1.61
+   "pct": -1.36
   },
   {
    "name": "美光MU",
@@ -149,14 +142,19 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 3.71168019925e-05,
-   "rate_pct": 0.0037
+   "rate": 2.8733802692e-05,
+   "rate_pct": 0.0029
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 9.9992015815e-06,
-   "rate_pct": 0.001
+   "rate": 4.7411805913e-06,
+   "rate_pct": 0.0005
   }
  ],
- "polymarket": []
+ "polymarket": [
+  {
+   "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "yes": 84.5
+  }
+ ]
 }
