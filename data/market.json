@@ -1,26 +1,26 @@
 {
- "generated_at": "2026-12-24T23:41:11.757943+08:00",
+ "generated_at": "2026-12-25T04:55:29.669675+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 106.034,
+   "price": 106.064,
    "previous": 106.16,
-   "pct": -0.12
+   "pct": -0.09
   },
   {
    "name": "美债30Y",
    "symbol": "^TYX",
-   "price": 5.4259996,
+   "price": 5.432,
    "previous": 5.372,
-   "pct": 1.01
+   "pct": 1.12
   },
   {
    "name": "美债10Y",
    "symbol": "^TNX",
-   "price": 5.026,
+   "price": 5.028,
    "previous": 4.979,
-   "pct": 0.94
+   "pct": 0.98
   },
   {
    "name": "美债5Y",
@@ -32,9 +32,9 @@
   {
    "name": "美债13周",
    "symbol": "^IRX",
-   "price": 4.332,
+   "price": 4.33,
    "previous": 4.29,
-   "pct": 0.98
+   "pct": 0.93
   },
   {
    "name": "联邦基金期货",
@@ -46,23 +46,23 @@
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 80.79,
+   "price": 80.93,
    "previous": 81.94,
-   "pct": -1.4
+   "pct": -1.23
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 28349.75,
+   "price": 28272.5,
    "previous": 28177.5,
-   "pct": 0.61
+   "pct": 0.34
   },
   {
    "name": "纳斯达克",
    "symbol": "^IXIC",
-   "price": 25211.627,
+   "price": 25187.15,
    "previous": 24420.18,
-   "pct": 3.24
+   "pct": 3.14
   },
   {
    "name": "韩国KOSPI",
@@ -74,51 +74,51 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 49300.7,
+   "price": 48433.23,
    "previous": 46406.33,
-   "pct": 6.24
+   "pct": 4.37
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1576.93,
+   "price": 1542.78,
    "previous": 1540.157,
-   "pct": 2.39
+   "pct": 0.17
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3655.4,
+   "price": 3646.7,
    "previous": 3635.9,
-   "pct": 0.54
+   "pct": 0.3
   },
   {
    "name": "美光MU",
    "symbol": "MU",
-   "price": 772.25,
+   "price": 760.19,
    "previous": 859.81,
-   "pct": -10.18
+   "pct": -11.59
   },
   {
    "name": "闪迪SNDK",
    "symbol": "SNDK",
-   "price": 89.135,
+   "price": 87.46,
    "previous": 96.55,
-   "pct": -7.68
+   "pct": -9.41
   },
   {
    "name": "西数WDC",
    "symbol": "WDC",
-   "price": 360.95,
+   "price": 359.77,
    "previous": 380.03,
-   "pct": -5.02
+   "pct": -5.33
   },
   {
    "name": "希捷STX",
    "symbol": "STX",
-   "price": 606.505,
+   "price": 601.03,
    "previous": 630.78,
-   "pct": -3.85
+   "pct": -4.72
   },
   {
    "name": "SK海力士",
@@ -137,9 +137,9 @@
   {
    "name": "费城半导体",
    "symbol": "^SOX",
-   "price": 9823.071,
+   "price": 9743.253,
    "previous": 10180.03,
-   "pct": -3.51
+   "pct": -4.29
   }
  ],
  "fng": {
@@ -149,13 +149,13 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 0.0001,
-   "rate_pct": 0.01
+   "rate": -2.36405159111e-05,
+   "rate_pct": -0.0024
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 7.37724383808e-05,
-   "rate_pct": 0.0074
+   "rate": -5.033920107e-06,
+   "rate_pct": -0.0005
   }
  ],
  "polymarket": [
@@ -166,10 +166,6 @@
   {
    "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
    "yes": 11.5
-  },
-  {
-   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-   "yes": 1.1
   },
   {
    "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
