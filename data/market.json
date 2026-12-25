@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:08:47.721640+08:00",
+ "generated_at": "2026-12-25T15:41:18.701171+08:00",
  "quotes": [
   {
    "name": "美元指数",
@@ -74,16 +74,16 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 49399.77,
+   "price": 49520.05,
    "previous": 44984.32,
-   "pct": 9.82
+   "pct": 10.08
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1563.79,
+   "price": 1568.3,
    "previous": 1485.674,
-   "pct": 5.26
+   "pct": 5.56
   },
   {
    "name": "黄金",
@@ -149,13 +149,13 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 2.83630407489e-05,
-   "rate_pct": 0.0028
+   "rate": -1.8240885987e-05,
+   "rate_pct": -0.0018
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 2.38003021959e-05,
-   "rate_pct": 0.0024
+   "rate": -5.3386431096e-06,
+   "rate_pct": -0.0005
   }
  ],
  "polymarket": [
