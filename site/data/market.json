@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-27T02:32:32.537160+08:00",
+ "generated_at": "2026-12-27T06:22:39.862767+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 106.064,
+   "price": 106.124,
    "previous": 106.16,
-   "pct": -0.09
+   "pct": -0.03
   },
   {
    "name": "美债30Y",
@@ -46,9 +46,9 @@
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 80.93,
+   "price": 80.63,
    "previous": 81.94,
-   "pct": -1.23
+   "pct": -1.6
   },
   {
    "name": "纳指期货",
@@ -74,16 +74,16 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 49571.18,
+   "price": 49176.1,
    "previous": 47983.52,
-   "pct": 3.31
+   "pct": 2.49
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1582.16,
+   "price": 1572.42,
    "previous": 1545.0103,
-   "pct": 2.4
+   "pct": 1.77
   },
   {
    "name": "黄金",
@@ -149,14 +149,19 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 4.0718704976e-06,
-   "rate_pct": 0.0004
+   "rate": -3.0717283786e-06,
+   "rate_pct": -0.0003
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 1.5436731013e-06,
-   "rate_pct": 0.0002
+   "rate": -1.9238952972e-06,
+   "rate_pct": -0.0002
   }
  ],
- "polymarket": []
+ "polymarket": [
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "yes": 10.5
+  }
+ ]
 }
