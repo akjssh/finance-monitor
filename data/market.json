@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28T03:43:26.661896+08:00",
+ "generated_at": "2026-12-28T07:20:26.151081+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 106.124,
+   "price": 106.153,
    "previous": 106.16,
-   "pct": -0.03
+   "pct": -0.01
   },
   {
    "name": "美债30Y",
@@ -39,23 +39,23 @@
   {
    "name": "联邦基金期货",
    "symbol": "ZQ=F",
-   "price": 95.83,
+   "price": 95.835,
    "previous": 95.933,
-   "pct": -0.11
+   "pct": -0.1
   },
   {
    "name": "WTI原油",
    "symbol": "CL=F",
-   "price": 80.63,
+   "price": 80.61,
    "previous": 81.94,
-   "pct": -1.6
+   "pct": -1.62
   },
   {
    "name": "纳指期货",
    "symbol": "NQ=F",
-   "price": 28246.5,
+   "price": 28186.25,
    "previous": 28177.5,
-   "pct": 0.24
+   "pct": 0.03
   },
   {
    "name": "纳斯达克",
@@ -74,23 +74,23 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 50135.67,
+   "price": 49189.2,
    "previous": 46998.785,
-   "pct": 6.67
+   "pct": 4.66
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1606.78,
+   "price": 1573.84,
    "previous": 1524.1122,
-   "pct": 5.42
+   "pct": 3.26
   },
   {
    "name": "黄金",
    "symbol": "GC=F",
-   "price": 3651.5,
+   "price": 3649.6,
    "previous": 3635.9,
-   "pct": 0.43
+   "pct": 0.38
   },
   {
    "name": "美光MU",
@@ -149,31 +149,31 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 3.99063833704e-05,
-   "rate_pct": 0.004
+   "rate": 5.98e-06,
+   "rate_pct": 0.0006
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 4.46351584256e-05,
-   "rate_pct": 0.0045
+   "rate": 1.596e-05,
+   "rate_pct": 0.0016
   }
  ],
  "polymarket": [
   {
    "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-   "yes": 90.5
-  },
-  {
-   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-   "yes": 0.4
+   "yes": 89.5
   },
   {
    "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
    "yes": 0.5
   },
   {
-   "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-   "yes": 0.7
+   "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+   "yes": 0.4
+  },
+  {
+   "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+   "yes": 8.5
   }
  ]
 }
