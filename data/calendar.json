@@ -1,45 +1,6 @@
 {
- "generated_at": "2026-12-30T16:18:26.742355+08:00",
+ "generated_at": "2026-12-31T00:22:53.856420+08:00",
  "events": [
-  {
-   "date": "2026-12-30",
-   "time": "05:30",
-   "ts": "2026-12-30T05:30:00+08:00",
-   "currency": "USD",
-   "title": "API Weekly Statistical Bulletin",
-   "impact": "Low",
-   "level": "L1",
-   "forecast": "",
-   "previous": "",
-   "approx": false,
-   "title_zh": "API周度数据报告"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "22:45",
-   "ts": "2026-12-30T22:45:00+08:00",
-   "currency": "USD",
-   "title": "Chicago PMI",
-   "impact": "Low",
-   "level": "L1",
-   "forecast": "56.2",
-   "previous": "57.4",
-   "approx": false,
-   "title_zh": "芝加哥PMI"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "23:30",
-   "ts": "2026-12-30T23:30:00+08:00",
-   "currency": "USD",
-   "title": "Crude Oil Inventories",
-   "impact": "Low",
-   "level": "L1",
-   "forecast": "0.5M",
-   "previous": "0.8M",
-   "approx": false,
-   "title_zh": "EIA原油库存"
-  },
   {
    "date": "2026-12-31",
    "time": "03:00",
@@ -158,6 +119,18 @@
    "ts": "2027-01-11T21:30:00+08:00",
    "currency": "USD",
    "title": "美国CPI通胀数据（预估日期）",
+   "impact": "High",
+   "level": "L2",
+   "forecast": "",
+   "previous": "",
+   "approx": true
+  },
+  {
+   "date": "2027-01-29",
+   "time": "21:30",
+   "ts": "2027-01-29T21:30:00+08:00",
+   "currency": "USD",
+   "title": "美国PCE物价指数（预估日期）",
    "impact": "High",
    "level": "L2",
    "forecast": "",
