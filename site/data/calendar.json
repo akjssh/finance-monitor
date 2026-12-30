@@ -1,30 +1,6 @@
 {
- "generated_at": "2026-12-29T20:18:59.447798+08:00",
+ "generated_at": "2026-12-30T09:25:49.209330+08:00",
  "events": [
-  {
-   "date": "2026-12-29",
-   "time": "22:00",
-   "ts": "2026-12-29T22:00:00+08:00",
-   "currency": "USD",
-   "title": "HPI m/m",
-   "impact": "Low",
-   "level": "L1",
-   "forecast": "0.1%",
-   "previous": "0.0%",
-   "approx": false
-  },
-  {
-   "date": "2026-12-29",
-   "time": "22:00",
-   "ts": "2026-12-29T22:00:00+08:00",
-   "currency": "USD",
-   "title": "S&P/CS Composite-20 HPI y/y",
-   "impact": "Low",
-   "level": "L1",
-   "forecast": "2.4%",
-   "previous": "2.6%",
-   "approx": false
-  },
   {
    "date": "2026-12-30",
    "time": "05:30",
@@ -59,7 +35,7 @@
    "title": "Crude Oil Inventories",
    "impact": "Low",
    "level": "L1",
-   "forecast": "",
+   "forecast": "0.5M",
    "previous": "0.8M",
    "approx": false,
    "title_zh": "EIA原油库存"
@@ -135,7 +111,7 @@
    "title": "Natural Gas Storage",
    "impact": "Low",
    "level": "L1",
-   "forecast": "",
+   "forecast": "-92B",
    "previous": "-101B",
    "approx": false,
    "title_zh": "天然气库存"
