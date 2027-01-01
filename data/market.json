@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T07:07:35.893106+08:00",
+ "generated_at": "2027-01-01T11:47:35.384290+08:00",
  "quotes": [
   {
    "name": "美元指数",
    "symbol": "DX-Y.NYB",
-   "price": 107.449,
+   "price": 107.447,
    "previous": 106.4,
-   "pct": 0.99
+   "pct": 0.98
   },
   {
    "name": "美债30Y",
@@ -74,16 +74,16 @@
   {
    "name": "比特币",
    "symbol": "BTC-USD",
-   "price": 49373.02,
-   "previous": 49236.99,
-   "pct": 0.28
+   "price": 49221.71,
+   "previous": 48965.03,
+   "pct": 0.52
   },
   {
    "name": "以太坊",
    "symbol": "ETH-USD",
-   "price": 1602.23,
-   "previous": 1577.5526,
-   "pct": 1.56
+   "price": 1591.46,
+   "previous": 1572.8896,
+   "pct": 1.18
   },
   {
    "name": "黄金",
@@ -149,13 +149,13 @@
  "funding": [
   {
    "symbol": "BTCUSDT",
-   "rate": 5.43923569666e-05,
-   "rate_pct": 0.0054
+   "rate": 6.1225824874e-06,
+   "rate_pct": 0.0006
   },
   {
    "symbol": "ETHUSDT",
-   "rate": 4.2097193459e-05,
-   "rate_pct": 0.0042
+   "rate": 1.77426925768e-05,
+   "rate_pct": 0.0018
   }
  ],
  "polymarket": [
